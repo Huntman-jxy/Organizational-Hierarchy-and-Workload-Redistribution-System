@@ -104,39 +104,49 @@ Screenshots demonstrating the execution and functionality of the system will be 
 
 ### 1. Organization Hierarchy
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1402" alt="02_view_hierarchy" src="https://github.com/user-attachments/assets/daecabb4-5819-4f72-b695-00da8cfc1402" />
+
 
 ### 2. Employee Details
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1066" alt="03_employee_details" src="https://github.com/user-attachments/assets/125b132e-8446-471b-a7e7-b0e78c838ae1" />
+
 
 ### 3. Reporting Chain
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1042" alt="04_reporting_chain" src="https://github.com/user-attachments/assets/6a36fb47-ef82-49c9-b179-1aef31c401d9" />
+
 
 ### 4. Task Assignment
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1474" alt="06_unassigned_task" src="https://github.com/user-attachments/assets/194e01c4-34bf-4185-9e9a-eca478e973ac" />
+<img width="1280" height="1522" alt="05_assign_and_view_task" src="https://github.com/user-attachments/assets/ca9a6258-89a3-4667-810b-65771520c27b" />
+
 
 ### 5. Unassigned Tasks
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added -->![Uploading 06_unassigned_task.png…]()
+
 
 ### 6. Task Completion
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1426" alt="07_complete_task" src="https://github.com/user-attachments/assets/9127db4b-c43c-43af-b668-01416308e1d2" />
+
 
 ### 7. Employee Transfer
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="1474" alt="08_transfer_employee" src="https://github.com/user-attachments/assets/8c265955-64e2-40fb-bacf-117dbff1d82a" />
+
 
 ### 8. Common Supervisor Identification
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="970" alt="09_common_supervisor" src="https://github.com/user-attachments/assets/ffab4005-351f-446a-ac12-be6642d89479" />
+
 
 ### 9. Input Validation
 
-<!-- Screenshot to be added -->
+<!-- Screenshot to be added --><img width="1280" height="922" alt="10_invalid_employee" src="https://github.com/user-attachments/assets/d8b78a03-0689-45a6-b4a0-0ce832feee81" />
+
 
 ## Future Improvements
 
