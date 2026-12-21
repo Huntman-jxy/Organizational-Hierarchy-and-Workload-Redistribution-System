@@ -153,4 +153,4 @@ Screenshots demonstrating the execution and functionality of the system will be 
 
 ## Author
 
-**Rahul Ghosh**
+**Rahul Ghosh, Purba Ray, Puja Kumari**
