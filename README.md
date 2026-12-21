@@ -98,50 +98,6 @@ Task allocation follows a skill-based and workload-aware approach:
 
    Replace `main.py` with the actual Python filename if it is different.
 
-## Sample Execution
-
-Screenshots demonstrating the execution and functionality of the system will be added here.
-
-### 1. Organization Hierarchy
-<img width="1280" height="1402" alt="02_view_hierarchy" src="https://github.com/user-attachments/assets/83e59b24-0955-4ad8-897e-21819a89d01b" />
-
-### 2. Employee Details
-<img width="802" height="544" alt="03_employee_details" src="https://github.com/user-attachments/assets/de015986-943c-4b07-823b-d44e0682ddbf" />
-
-
-
-### 3. Reporting Chain
-<img width="621" height="532" alt="04_reporting_chain" src="https://github.com/user-attachments/assets/216e0656-2b28-4361-816d-ad66472139f8" />
-
-
-### 4. Task Assignment
-<img width="838" height="1027" alt="05_assign_and_view_task" src="https://github.com/user-attachments/assets/4b033810-82ca-4181-a2d9-125a455615d9" />
-
-
-### 5. Unassigned Tasks
-
-<img width="927" height="966" alt="06_unassigned_task" src="https://github.com/user-attachments/assets/dc50109a-c776-47a3-a5e2-8179b0fe2314" />
-
-
-### 6. Task Completion
-
-<img width="890" height="921" alt="07_complete_task" src="https://github.com/user-attachments/assets/517a54b5-b851-498d-aa66-09ecdc270c63" />
-
-
-### 7. Employee Transfer
-
-<img width="652" height="960" alt="08_transfer_employee" src="https://github.com/user-attachments/assets/d7230633-f4e2-4c68-b018-b9428c734b01" />
-
-
-### 8. Common Supervisor Identification
-
-<img width="729" height="472" alt="09_common_supervisor" src="https://github.com/user-attachments/assets/25d17af8-236f-4e80-bed3-d2e300d4f197" />
-
-
-### 9. Input Validation
-
-<img width="587" height="397" alt="10_invalid_employee" src="https://github.com/user-attachments/assets/da3fc4b9-7376-4c91-b9b8-d664c1767ddd" />
-
 
 ## Future Improvements
 
