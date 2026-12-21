@@ -103,49 +103,44 @@ Task allocation follows a skill-based and workload-aware approach:
 Screenshots demonstrating the execution and functionality of the system will be added here.
 
 ### 1. Organization Hierarchy
-
-<!-- Screenshot to be added --><img width="1280" height="1402" alt="02_view_hierarchy" src="https://github.com/user-attachments/assets/daecabb4-5819-4f72-b695-00da8cfc1402" />
-
+<img width="1280" height="1402" alt="02_view_hierarchy" src="https://github.com/user-attachments/assets/83e59b24-0955-4ad8-897e-21819a89d01b" />
 
 ### 2. Employee Details
+<img width="802" height="544" alt="03_employee_details" src="https://github.com/user-attachments/assets/de015986-943c-4b07-823b-d44e0682ddbf" />
 
-<!-- Screenshot to be added --><img width="1280" height="1066" alt="03_employee_details" src="https://github.com/user-attachments/assets/125b132e-8446-471b-a7e7-b0e78c838ae1" />
 
 
 ### 3. Reporting Chain
-
-<!-- Screenshot to be added --><img width="1280" height="1042" alt="04_reporting_chain" src="https://github.com/user-attachments/assets/6a36fb47-ef82-49c9-b179-1aef31c401d9" />
+<img width="621" height="532" alt="04_reporting_chain" src="https://github.com/user-attachments/assets/216e0656-2b28-4361-816d-ad66472139f8" />
 
 
 ### 4. Task Assignment
-
-<!-- Screenshot to be added --><img width="1280" height="1474" alt="06_unassigned_task" src="https://github.com/user-attachments/assets/194e01c4-34bf-4185-9e9a-eca478e973ac" />
-<img width="1280" height="1522" alt="05_assign_and_view_task" src="https://github.com/user-attachments/assets/ca9a6258-89a3-4667-810b-65771520c27b" />
+<img width="838" height="1027" alt="05_assign_and_view_task" src="https://github.com/user-attachments/assets/4b033810-82ca-4181-a2d9-125a455615d9" />
 
 
 ### 5. Unassigned Tasks
 
-<!-- Screenshot to be added -->![Uploading 06_unassigned_task.png…]()
+<img width="927" height="966" alt="06_unassigned_task" src="https://github.com/user-attachments/assets/dc50109a-c776-47a3-a5e2-8179b0fe2314" />
 
 
 ### 6. Task Completion
 
-<!-- Screenshot to be added --><img width="1280" height="1426" alt="07_complete_task" src="https://github.com/user-attachments/assets/9127db4b-c43c-43af-b668-01416308e1d2" />
+<img width="890" height="921" alt="07_complete_task" src="https://github.com/user-attachments/assets/517a54b5-b851-498d-aa66-09ecdc270c63" />
 
 
 ### 7. Employee Transfer
 
-<!-- Screenshot to be added --><img width="1280" height="1474" alt="08_transfer_employee" src="https://github.com/user-attachments/assets/8c265955-64e2-40fb-bacf-117dbff1d82a" />
+<img width="652" height="960" alt="08_transfer_employee" src="https://github.com/user-attachments/assets/d7230633-f4e2-4c68-b018-b9428c734b01" />
 
 
 ### 8. Common Supervisor Identification
 
-<!-- Screenshot to be added --><img width="1280" height="970" alt="09_common_supervisor" src="https://github.com/user-attachments/assets/ffab4005-351f-446a-ac12-be6642d89479" />
+<img width="729" height="472" alt="09_common_supervisor" src="https://github.com/user-attachments/assets/25d17af8-236f-4e80-bed3-d2e300d4f197" />
 
 
 ### 9. Input Validation
 
-<!-- Screenshot to be added --><img width="1280" height="922" alt="10_invalid_employee" src="https://github.com/user-attachments/assets/d8b78a03-0689-45a6-b4a0-0ce832feee81" />
+<img width="587" height="397" alt="10_invalid_employee" src="https://github.com/user-attachments/assets/da3fc4b9-7376-4c91-b9b8-d664c1767ddd" />
 
 
 ## Future Improvements
