@@ -305,6 +305,7 @@ def common_supervisor(emp_id1,emp_id2):
         if i in b:
             return i
 
+
 while True:
 
     print("\n========== ORGANIZATION MANAGEMENT SYSTEM ==========")
@@ -320,13 +321,23 @@ while True:
     print("9. Complete Task")
     print("10. Exit")
 
-    choice = int(input("\nEnter your choice: "))
+    try:
+        choice = int(input("\nEnter your choice: "))
+    except ValueError:
+        print("Invalid input! Please enter a numeric choice.")
+        continue
+
     if choice == 0:
-        print(organization[1]["name"],"\n")
+        print(organization[1]["name"], "\n")
         viewsubordinates(1)
-        
+
     elif choice == 1:
-        emp_id = int(input("Enter Employee ID: "))
+        try:
+            emp_id = int(input("Enter Employee ID: "))
+        except ValueError:
+            print("Invalid Employee ID! Please enter a number.")
+            continue
+
         if emp_id in organization:
             print("\nSubordinates of", organization[emp_id]["name"], ":")
             viewsubordinates(emp_id)
@@ -334,11 +345,21 @@ while True:
             print("Employee not found")
 
     elif choice == 2:
-        emp_id = int(input("Enter Employee ID: "))
+        try:
+            emp_id = int(input("Enter Employee ID: "))
+        except ValueError:
+            print("Invalid Employee ID! Please enter a number.")
+            continue
+
         display_employee_details(emp_id)
 
     elif choice == 3:
-        emp_id = int(input("Enter Employee ID: "))
+        try:
+            emp_id = int(input("Enter Employee ID: "))
+        except ValueError:
+            print("Invalid Employee ID! Please enter a number.")
+            continue
+
         print("\nReporting Chain:")
         reporting_chain(emp_id)
 
@@ -346,19 +367,38 @@ while True:
         assign_task()
 
     elif choice == 5:
-        emp_id = int(input("Enter Employee ID to transfer: "))
-        new_supervisor = int(input("Enter New Supervisor ID: "))
+        try:
+            emp_id = int(input("Enter Employee ID to transfer: "))
+            new_supervisor = int(input("Enter New Supervisor ID: "))
+        except ValueError:
+            print("Invalid input! Employee IDs must be numeric.")
+            continue
+
         transfer_employee(emp_id, new_supervisor)
 
     elif choice == 6:
-        emp_id1 = int(input("Enter First Employee ID: "))
-        emp_id2 = int(input("Enter Second Employee ID: "))
+        try:
+            emp_id1 = int(input("Enter First Employee ID: "))
+            emp_id2 = int(input("Enter Second Employee ID: "))
+        except ValueError:
+            print("Invalid input! Employee IDs must be numeric.")
+            continue
+
         result = common_supervisor(emp_id1, emp_id2)
-        print("Common Supervisor:", organization[result]["name"])
-        print("Supervisor ID:", result)
+
+        if result is not None and result in organization:
+            print("Common Supervisor:", organization[result]["name"])
+            print("Supervisor ID:", result)
+        else:
+            print("No common supervisor found.")
 
     elif choice == 7:
-        emp_id = int(input("Enter Employee ID: "))
+        try:
+            emp_id = int(input("Enter Employee ID: "))
+        except ValueError:
+            print("Invalid Employee ID! Please enter a number.")
+            continue
+
         view_employee_tasks(emp_id)
 
     elif choice == 8:
@@ -368,11 +408,8 @@ while True:
         complete_task()
 
     elif choice == 10:
-
         print("Exiting Organization Management System...")
         break
 
     else:
-
         print("Invalid choice. Please try again.")
-    
